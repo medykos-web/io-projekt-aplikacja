@@ -203,4 +203,22 @@ function render() {
   counter.textContent = `${active} aktywnych / ${state.tasks.length} łącznie`;
 }
 
+// ---------- FR-11: tryb ciemny ----------
+const THEME_KEY = 'taskflow.theme';
+const themeToggle = $('#theme-toggle');
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const dark = theme === 'dark';
+  themeToggle.textContent = dark ? '☀️ Tryb jasny' : '🌙 Tryb ciemny';
+  themeToggle.setAttribute('aria-pressed', String(dark));
+}
+
+themeToggle.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  localStorage.setItem(THEME_KEY, next);
+  applyTheme(next);
+});
+
+applyTheme(document.documentElement.dataset.theme || 'light');
 render();

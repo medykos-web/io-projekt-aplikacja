@@ -4,6 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TaskFlow – menedżer zadań</title>
+  <script>
+    // FR-11: ustawienie motywu przed renderowaniem strony (bez „mignięcia” jasnego tła)
+    (function () {
+      var saved = localStorage.getItem('taskflow.theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,6 +21,8 @@
       <h1>TaskFlow</h1>
     </div>
     <p class="tagline">Prosty menedżer zadań w przeglądarce</p>
+    <!-- FR-11: przełącznik trybu ciemnego -->
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">🌙 Tryb ciemny</button>
   </header>
 
   <main class="layout">

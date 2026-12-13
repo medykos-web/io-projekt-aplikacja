@@ -2,8 +2,8 @@
 
 TaskFlow to prosta aplikacja webowa do zarządzania zadaniami, napisana w czystym HTML5, CSS3 i JavaScript (bez bibliotek i bez serwera). Powstała na Laboratorium 2 z Inżynierii Programowania.
 
-**Wersja online (GitHub Pages):** https://medykos-web.github.io/io-projekt-aplikacja/
-**Tablica Kanban (Trello):** Projekt_IO_Kanban
+- **Wersja online (GitHub Pages):** https://medykos-web.github.io/io-projekt-aplikacja/
+- **Tablica Kanban (Trello):** Projekt_IO_Kanban
 
 ## Funkcje (wymagania funkcjonalne)
 
@@ -17,6 +17,7 @@ TaskFlow to prosta aplikacja webowa do zarządzania zadaniami, napisana w czysty
 | FR-06 | Usuwanie zadania z potwierdzeniem | Średni | 2 |
 | FR-07 | Filtrowanie wg statusu i priorytetu | Średni | 3 |
 | FR-08 | Wyszukiwanie po tytule i opisie | Niski | 2 |
+| FR-11 | Tryb ciemny (zapamiętywany, domyślnie wg systemu) | Niski | 2 |
 
 ## Uruchomienie lokalne
 

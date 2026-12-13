@@ -11,7 +11,28 @@
   --low: #2e9d5b;
   --overdue-bg: #fdecec;
   --shadow: 0 2px 8px rgba(20, 30, 60, 0.08);
+  color-scheme: light;
 }
+
+/* FR-11: tryb ciemny – nadpisanie zmiennych kolorów */
+:root[data-theme="dark"] {
+  --bg: #12151c;
+  --surface: #1c212b;
+  --text: #e6e9ef;
+  --muted: #a3abbd;
+  --border: #2e3544;
+  --accent: #5b8cff;
+  --accent-text: #0b1020;
+  --high: #ff6b6b;
+  --medium: #f5a524;
+  --low: #3ecf7a;
+  --overdue-bg: #3a1f24;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
+:root[data-theme="dark"] .badge { color: #0b1020; }
+
+body { transition: background-color 0.2s, color 0.2s; }
 
 * { box-sizing: border-box; }
 
@@ -38,6 +59,16 @@ body {
 }
 h1 { margin: 0; font-size: 1.6rem; }
 .tagline { margin: 0; color: var(--muted); }
+.theme-toggle {
+  margin-left: auto;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit; font-size: 0.9rem;
+  cursor: pointer;
+}
 
 .layout {
   display: grid;
